@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ABDULLAH JUTT (AWO) | Portfolio</title>
+  <style>
+    :root {
+      --bg: #0b0f17;
+      --bg-card: #131a26;
+      --bg-soft: #1a2333;
+      --text: #f3f6fb;
+      --muted: #9aa6bd;
+      --accent: #7c5cff;
+      --accent-2: #00d4ff;
+      --border: rgba(255, 255, 255, 0.09);
+      --shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+    }
+
+    html[data-theme="light"] {
+      --bg: #f4f7fb;
+      --bg-card: #ffffff;
+      --bg-soft: #eef2f8;
+      --text: #111827;
+      --muted: #4b5563;
+      --accent: #5b3df5;
+      --accent-2: #0284c7;
+      --border: rgba(17, 24, 39, 0.1);
+      --shadow: 0 10px 26px rgba(15, 23, 42, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      transition: background 0.25s ease, color 0.25s ease;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 0 18px;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: color-mix(in srgb, var(--bg) 86%, transparent);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 64px;
+      gap: 12px;
+    }
+
+    .brand {
+      font-weight: 800;
+      font-size: 1.15rem;
+      letter-spacing: 0.5px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .brand span {
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      font-size: 0.95rem;
+      color: var(--muted);
+    }
+
+    .nav-links a:hover {
+      color: var(--text);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .btn {
+      border: 1px solid var(--border);
+      background: var(--bg-soft);
+      color: var(--text);
+      padding: 8px 14px;
+      border-radius: 10px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: transform 0.15s ease, border-color 0.2s ease, background 0.2s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+      border-color: var(--accent);
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      color: #ffffff;
+      border: none;
+    }
+
+    .menu-btn {
+      display: none;
+    }
+
+    .mobile-menu {
+      display: none;
+      flex-direction: column;
+      padding: 12px 18px 18px;
+      gap: 10px;
+      border-bottom: 1px solid var(--border);
+      background: var(--bg-card);
+    }
+
+    .mobile-menu.open {
+      display: flex;
+    }
+
+    .mobile-menu a {
+      padding: 8px 4px;
+      color: var(--muted);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .mobile-menu a:last-child {
+      border-bottom: none;
+    }
+
+    .hero {
+      padding: 64px 0 42px;
+      text-align: center;
+    }
+
+    .badge-pill {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      color: var(--accent-2);
+      margin-bottom: 16px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 5vw, 3.2rem);
+      font-weight: 800;
+      line-height: 1.18;
+      margin-bottom: 14px;
+    }
+
+    .hero p {
+      max-width: 680px;
+      margin: 0 auto 26px;
+      color: var(--muted);
+      font-size: 1.02rem;
+    }
+
+    .hero-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+    }
+
+    section {
+      padding: 36px 0;
+    }
+
+    .section-title {
+      font-size: 1.45rem;
+      font-weight: 700;
+      margin-bottom: 18px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+      box-shadow: var(--shadow);
+    }
+
+    .card h3 {
+      font-size: 1.1rem;
+      margin-bottom: 8px;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+
+    .skills-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .tag {
+      padding: 8px 13px;
+      border-radius: 10px;
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      font-size: 0.88rem;
+      font-weight: 600;
+    }
+
+    .links-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+    }
+
+    .link-card {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 16px;
+      border-radius: 14px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      font-weight: 600;
+      font-size: 0.92rem;
+      transition: transform 0.15s ease, border-color 0.2s ease;
+    }
+
+    .link-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--accent);
+    }
+
+    footer {
+      margin-top: 40px;
+      padding: 26px 0;
+      border-top: 1px solid var(--border);
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 760px) {
+      .nav-links {
+        display: none;
+      }
+      .menu-btn {
+        display: inline-flex;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a href="#" class="brand">👑 <span>ABDULLAH JUTT</span> <small style="color:var(--muted);font-weight:600;">(AWO)</small></a>
+
+      <nav class="nav-links">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#stack">Tech Stack</a>
+        <a href="#connect">Connect</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="themeToggle" class="btn" type="button" aria-label="Toggle Day or Night Theme">
+          <span id="themeIcon">☀️</span>
+          <span id="themeText">Day</span>
+        </button>
+        <button id="menuToggle" class="btn menu-btn" type="button" aria-label="Toggle Menu">☰</button>
+      </div>
+    </div>
+
+    <div id="mobileMenu" class="mobile-menu">
+      <a href="#about" onclick="closeMenu()">About</a>
+      <a href="#projects" onclick="closeMenu()">Projects</a>
+      <a href="#stack" onclick="closeMenu()">Tech Stack</a>
+      <a href="#connect" onclick="closeMenu()">Connect</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="badge-pill">Safdarabad / Sheikhupura • Pakistan 🇵🇰</div>
+      <h1>Abdullah Jutt — <span>AWO</span></h1>
+      <p>
+        Web Developer, Digital Creator &amp; Builder of AWO Digital Projects. Crafting modern web apps,
+        hosting solutions, calculators, and interactive browser experiences.
+      </p>
+      <div class="hero-buttons">
+        <a href="https://awo-hosting-web.kesug.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">🌐 AWO Official Website</a>
+        <a href="https://wa.me/923480752989" target="_blank" rel="noopener noreferrer" class="btn">💬 WhatsApp Chat</a>
+        <a href="https://github.com/Abdullah-king-on" target="_blank" rel="noopener noreferrer" class="btn">💻 GitHub Profile</a>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2 class="section-title">👨‍💻 About Me</h2>
+      <div class="card">
+        <p>
+          I'm <strong>ABDULLAH JUTT</strong> (<strong>AWO</strong>), building digital platforms, web tools,
+          hosting showcases, and creative media content. Focused on clean code, practical web solutions,
+          and continuous growth.
+        </p>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2 class="section-title">🏢 AWO Projects</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>AWO Hosting</h3>
+          <p>Web hosting and website solutions for creators and projects.</p>
+        </div>
+        <div class="card">
+          <h3>AWO HUB</h3>
+          <p>Digital downloads and resource hub under the AWO ecosystem.</p>
+        </div>
+        <div class="card">
+          <h3>AWO School</h3>
+          <p>Online education and digital school management platform concept.</p>
+        </div>
+        <div class="card">
+          <h3>AWO Global Marketplace</h3>
+          <p>Digital marketplace platform for online services and items.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="stack">
+      <h2 class="section-title">💻 Languages &amp; Tools</h2>
+      <div class="skills-wrap">
+        <span class="tag">HTML5</span>
+        <span class="tag">CSS3</span>
+        <span class="tag">JavaScript</span>
+        <span class="tag">PHP</span>
+        <span class="tag">SQLite</span>
+        <span class="tag">JSON</span>
+        <span class="tag">Git &amp; GitHub</span>
+        <span class="tag">Vercel</span>
+        <span class="tag">Canva</span>
+        <span class="tag">Figma</span>
+      </div>
+    </section>
+
+    <section id="connect">
+      <h2 class="section-title">🌐 Connect With Me</h2>
+      <div class="links-grid">
+        <a class="link-card" href="https://github.com/Abdullah-king-on" target="_blank" rel="noopener noreferrer"><span>GitHub (@Abdullah-king-on)</span><span>↗</span></a>
+        <a class="link-card" href="https://youtube.com/@abdullahwainsofficial?si=YdT_-QD9_P8RIhEN" target="_blank" rel="noopener noreferrer"><span>YouTube • Abdullah Wains Official</span><span>↗</span></a>
+        <a class="link-card" href="https://youtube.com/@abdullahofficial.195?si=2hegKj_jHqd9sUmm" target="_blank" rel="noopener noreferrer"><span>YouTube • Abdullah Official 195</span><span>↗</span></a>
+        <a class="link-card" href="https://www.facebook.com/abdullahcyber" target="_blank" rel="noopener noreferrer"><span>Facebook • Abdullah Cyber</span><span>↗</span></a>
+        <a class="link-card" href="https://www.tiktok.com/@abdullahwainceofficial?_r=1&_t=ZN-9BMKgzvxC0w" target="_blank" rel="noopener noreferrer"><span>TikTok • Waince Official</span><span>↗</span></a>
+        <a class="link-card" href="https://www.tiktok.com/@Abdullah_jutt_official_1" target="_blank" rel="noopener noreferrer"><span>TikTok • Abdullah Jutt Official 1</span><span>↗</span></a>
+        <a class="link-card" href="https://wa.me/923480752989" target="_blank" rel="noopener noreferrer"><span>WhatsApp • 03480752989</span><span>↗</span></a>
+        <a class="link-card" href="https://whatsapp.com/channel/0029VbEDrHL35fLx0oXqht1l" target="_blank" rel="noopener noreferrer"><span>WhatsApp Channel • AWO</span><span>↗</span></a>
+        <a class="link-card" href="https://awo-hosting-web.kesug.com/" target="_blank" rel="noopener noreferrer"><span>AWO Official Website</span><span>↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <strong>ABDULLAH JUTT (AWO)</strong> • Dream Big • Build Smart • Never Give Up 🇵🇰
+    </div>
+  </footer>
+
+  <script>
+    const htmlEl = document.documentElement;
+    const themeToggle = document.getElementById("themeToggle");
+    const themeIcon = document.getElementById("themeIcon");
+    const themeText = document.getElementById("themeText");
+    const menuToggle = document.getElementById("menuToggle");
+    const mobileMenu = document.getElementById("mobileMenu");
+
+    function applyTheme(theme) {
+      htmlEl.setAttribute("data-theme", theme);
+      localStorage.setItem("awo_theme", theme);
+      if (theme === "dark") {
+        themeIcon.textContent = "☀️";
+        themeText.textContent = "Day";
+      } else {
+        themeIcon.textContent = "🌙";
+        themeText.textContent = "Night";
+      }
+    }
+
+    const savedTheme = localStorage.getItem("awo_theme") || "dark";
+    applyTheme(savedTheme);
+
+    themeToggle.addEventListener("click", () => {
+      const current = htmlEl.getAttribute("data-theme");
+      applyTheme(current === "dark" ? "light" : "dark");
+    });
+
+    menuToggle.addEventListener("click", () => {
+      mobileMenu.classList.toggle("open");
+    });
+
+    function closeMenu() {
+      mobileMenu.classList.remove("open");
+    }
+  </script>
+</body>
+</html>
