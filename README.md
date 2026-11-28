@@ -1,12 +1,12 @@
 <div align="center">
 
 # awo-portfolio
-### HTML5 Web Project by Abdullah Jutt (AWO)
+### HTML5 & Web Project by Abdullah (AWO)
 
-👑 **ABDULLAH JUTT**  
+👑 **ABDULLAH (AWO)**  
 🚀 **Web Developer | Digital Creator | AWO Projects**
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=24&pause=1000&color=9B5CFF&background=0D1117&center=true&vCenter=true&width=650&lines=Welcome+to+My+GitHub!;I'm+ABDULLAH+JUTT;Building+Ideas+Into+Reality;Creating+AWO+Digital+Projects" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=24&pause=1000&color=9B5CFF&background=0D1117&center=true&vCenter=true&width=650&lines=Welcome+to+My+GitHub!;I'm+ABDULLAH+(AWO);Building+Ideas+Into+Reality;Creating+AWO+Digital+Projects" alt="Typing SVG" />
 
 <br>
 
@@ -18,16 +18,15 @@
 
 ## 👨‍💻 About Me
 
-Hello! I'm **ABDULLAH JUTT** (**AWO**), a passionate Web Developer and Digital Creator from Pakistan.
+Hello! I'm **Abdullah**, known by the brand alias **AWO** (**اے ڈبلیو او**), a passionate Web Developer and Digital Creator from Pakistan.
 
-I enjoy creating modern websites, digital platforms, hosting solutions, and innovative online projects.
+I build modern websites, single-file web tools, hosting solutions, and short-form digital content across social platforms.
 
-* 🔭 Working on **AWO Digital Projects**
-* 💻 Interested in **Web Development & Software Engineering**
-* 🌱 Exploring **Artificial Intelligence & Automation**
-* 🏢 Building **AWO** digital platforms
-* 🤝 Open to collaborations and creative projects
-* 📍 **Safdarabad / Sheikhupura, Pakistan 🇵🇰**
+* 🔭 Working on **AWO Digital Projects** & single-file `index.php` / HTML5 tools
+* 💻 Focused on **HTML5, CSS3, JavaScript, PHP & SQLite** with **Day/Night Toggle UI**
+* 🎬 Creating content for **YouTube & TikTok** (@abdullahofficial.195 • @abdullahwainceofficial)
+* 📍 **Dhaban Kalan, Chak No. 13 RB, Safdarabad, Sheikhupura, Pakistan 🇵🇰**
+* 📧 **Contact Email:** abdullahwainceofficial@gmail.com
 
 ---
 
@@ -35,13 +34,15 @@ I enjoy creating modern websites, digital platforms, hosting solutions, and inno
 
 | Project | Description |
 | :--- | :--- |
-| **AWO Hosting** | Web hosting and website solutions |
+| **AWO Hosting** | Web hosting and domain solutions (`awo-hosting-web.kesug.com`) |
+| **AWO Portfolio** | Official portfolio & showcase (`awo-portfolio-lake.vercel.app`) |
 | **AWO HUB** | Digital downloads platform |
 | **AWO School** | Online education and school management |
 | **AWO Global Marketplace** | Digital marketplace |
-| **AWO Digital Projects** | Web development solutions |
+| **AWO Digital Projects** | Web development & single-file tools |
 
-🌐 **Official Website:** [https://awo-hosting-web.kesug.com/](https://awo-hosting-web.kesug.com/)
+🌐 **Hosting Website:** [https://awo-hosting-web.kesug.com/](https://awo-hosting-web.kesug.com/)  
+💼 **Portfolio Website:** [https://awo-portfolio-lake.vercel.app/](https://awo-portfolio-lake.vercel.app/)
 
 ---
 
@@ -87,35 +88,47 @@ I enjoy creating modern websites, digital platforms, hosting solutions, and inno
 <a href="https://github.com/Abdullah-king-on">
   <img src="https://img.shields.io/badge/GitHub-Abdullah--king--on-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
+<a href="https://www.youtube.com/@abdullahofficial.195">
+  <img src="https://img.shields.io/badge/YouTube-AWO_Official_(@abdullahofficial.195)-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube Channel" />
+</a>
 <a href="https://youtube.com/@abdullahwainsofficial?si=YdT_-QD9_P8RIhEN">
-  <img src="https://img.shields.io/badge/YouTube-Abdullah_Wains_Official-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube Channel 1" />
-</a>
-<a href="https://youtube.com/@abdullahofficial.195?si=2hegKj_jHqd9sUmm">
-  <img src="https://img.shields.io/badge/YouTube-Abdullah_Official_195-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube Channel 2" />
+  <img src="https://img.shields.io/badge/YouTube-Abdullah_Wains_Official-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube Channel 2" />
 </a>
 
 <br>
 
-<a href="https://www.facebook.com/abdullahcyber">
-  <img src="https://img.shields.io/badge/Facebook-Abdullah_Cyber-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
+<a href="https://www.facebook.com/abdullahwainceofficial">
+  <img src="https://img.shields.io/badge/Facebook-abdullahwainceofficial-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook Direct" />
 </a>
-<a href="https://www.tiktok.com/@abdullahwainceofficial?_r=1&_t=ZN-9BMKgzvxC0w">
-  <img src="https://img.shields.io/badge/TikTok-Waince_Official-111111?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok 1" />
+<a href="https://www.facebook.com/share/1EhLbpeMcZ/">
+  <img src="https://img.shields.io/badge/Facebook-Share_Link-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook Share" />
 </a>
-<a href="https://www.tiktok.com/@Abdullah_jutt_official_1">
-  <img src="https://img.shields.io/badge/TikTok-Abdullah_Jutt_Official_1-111111?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok 2" />
+<a href="https://www.tiktok.com/@abdullahwainceofficial?_r=1&_t=ZN-9BlyQC6H2kI">
+  <img src="https://img.shields.io/badge/TikTok-abdullahwainceofficial-111111?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" />
 </a>
 
 <br>
 
+<a href="https://www.instagram.com/invites/contact/?utm_source=ig_contact_invite&utm_medium=copy_link&utm_content=yigiwep">
+  <img src="https://img.shields.io/badge/Instagram-Invite_Link-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+</a>
+<a href="https://mobile.capcutshare.com/sv2/ZSsAtU8v5/">
+  <img src="https://img.shields.io/badge/CapCut-abdullahwaince-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="CapCut Share" />
+</a>
 <a href="https://wa.me/923480752989">
   <img src="https://img.shields.io/badge/WhatsApp-03480752989-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp Chat" />
 </a>
+
+<br>
+
 <a href="https://whatsapp.com/channel/0029VbEDrHL35fLx0oXqht1l">
   <img src="https://img.shields.io/badge/WhatsApp-Official_Channel-128C7E?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp Channel" />
 </a>
+<a href="https://awo-portfolio-lake.vercel.app/">
+  <img src="https://img.shields.io/badge/Portfolio-AWO_Portfolio-6E2CF2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="AWO Portfolio" />
+</a>
 <a href="https://awo-hosting-web.kesug.com/">
-  <img src="https://img.shields.io/badge/AWO-Official_Website-6E2CF2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="AWO Official Website" />
+  <img src="https://img.shields.io/badge/Hosting-AWO_Official_Website-0284C7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="AWO Official Website" />
 </a>
 
 </div>
@@ -124,7 +137,7 @@ I enjoy creating modern websites, digital platforms, hosting solutions, and inno
 
 <div align="center">
 
-### 👑 ABDULLAH JUTT
+### 👑 ABDULLAH (AWO)
 
 **Made with ❤️ in Pakistan 🇵🇰**
 
