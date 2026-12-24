@@ -127,8 +127,8 @@ I build modern websites, single-file web tools, hosting solutions, and short-for
 <a href="https://awo-portfolio-lake.vercel.app/">
   <img src="https://img.shields.io/badge/Portfolio-AWO_Portfolio-6E2CF2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="AWO Portfolio" />
 </a>
-<a href="https://awo-hosting-web.kesug.com/">
-  <img src="https://img.shields.io/badge/Hosting-AWO_Official_Website-0284C7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="AWO Official Website" />
+<a href="https://awo-code-lab.kesug.com">
+  <img for-the-badge="https://img.shields.io/badge/Hosting-AWO_Official_Website-0284C7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="AWO Official Website" />
 </a>
 
 </div>
